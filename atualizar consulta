@@ -1,0 +1,47 @@
+# Função para atualizar uma consulta
+def atualizar_consulta():
+    print("\n===== ATUALIZAR CONSULTA =====")
+
+    id_busca = input("Digite o ID da consulta que deseja atualizar: ")
+
+    if not id_busca.isdigit():
+        print("\nID inválido! Digite apenas números.")
+        return
+
+    for consulta in consultas:
+
+        if consulta["id"] == int(id_busca):
+
+            print("\nConsulta encontrada!")
+            print("Pressione ENTER para manter a informação atual.")
+
+            paciente = input(f"Nome do paciente ({consulta['paciente']}): ")
+            telefone = input(f"Telefone ({consulta['telefone']}): ")
+            medico = input(f"Médico ({consulta['medico']}): ")
+            especialidade = input(f"Especialidade ({consulta['especialidade']}): ")
+            data = input(f"Data ({consulta['data']}): ")
+            horario = input(f"Horário ({consulta['horario']}): ")
+
+            # Atualizando somente os campos preenchidos
+            if paciente:
+                consulta["paciente"] = paciente
+
+            if telefone:
+                consulta["telefone"] = telefone
+
+            if medico:
+                consulta["medico"] = medico
+
+            if especialidade:
+                consulta["especialidade"] = especialidade
+
+            if data:
+                consulta["data"] = data
+
+            if horario:
+                consulta["horario"] = horario
+
+            print("\nConsulta atualizada com sucesso!")
+            return
+
+    print("\nConsulta não encontrada!")
