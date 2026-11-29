@@ -1,0 +1,25 @@
+# Menu principal
+while True:
+    print("\n===== AGENDA CLÍNICA =====")
+    print("1 - Cadastrar consulta")
+    print("2 - Listar consultas")
+    print("3 - Buscar consulta")
+    print("0 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == "1":
+        cadastrar_consulta()
+
+    elif opcao == "2":
+        listar_consultas()
+
+    elif opcao == "3":
+        buscar_consulta()
+
+    elif opcao == "0":
+        print("Encerrando o sistema...")
+        break
+
+    else:
+        print("Opção inválida!")
