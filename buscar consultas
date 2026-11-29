@@ -1,0 +1,27 @@
+# Função para buscar uma consulta pelo ID
+def buscar_consulta():
+    print("\n===== BUSCAR CONSULTA =====")
+
+    id_busca = input("Digite o ID da consulta: ")
+
+    # Percorrendo a lista de consultas
+    for consulta in consultas:
+
+        # Verificando se o ID corresponde ao informado
+        if consulta["id"] == int(id_busca):
+
+            print("\nConsulta encontrada!")
+            print("------------------------------")
+            print(f"ID: {consulta['id']}")
+            print(f"Paciente: {consulta['paciente']}")
+            print(f"Telefone: {consulta['telefone']}")
+            print(f"Médico: {consulta['medico']}")
+            print(f"Especialidade: {consulta['especialidade']}")
+            print(f"Data: {consulta['data']}")
+            print(f"Horário: {consulta['horario']}")
+            print(f"Status: {consulta['status']}")
+            print("------------------------------")
+
+            return
+
+    print("\nConsulta não encontrada!")
