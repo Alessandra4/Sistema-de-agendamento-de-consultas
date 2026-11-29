@@ -1,0 +1,78 @@
+# Lista que armazenará as consultas
+consultas = []
+
+
+# Função para cadastrar uma consulta
+def cadastrar_consulta():
+    print("\n===== CADASTRO DE CONSULTA =====")
+
+    # Recebendo as informações
+    paciente = input("Nome do paciente: ")
+    telefone = input("Telefone: ")
+    medico = input("Nome do médico: ")
+    especialidade = input("Especialidade: ")
+    data = input("Data da consulta: ")
+    horario = input("Horário da consulta: ")
+
+    # Organizando as informações em um dicionário
+    consulta = {
+        "id": len(consultas) + 1,
+        "paciente": paciente,
+        "telefone": telefone,
+        "medico": medico,
+        "especialidade": especialidade,
+        "data": data,
+        "horario": horario,
+        "status": "Agendada"
+    }
+
+    # Adicionando a consulta à lista
+    consultas.append(consulta)
+
+    print("\nConsulta cadastrada com sucesso!")
+    print(f"ID da consulta: {consulta['id']}")
+
+
+# Função para listar as consultas
+def listar_consultas():
+    print("\n===== CONSULTAS CADASTRADAS =====")
+
+    if len(consultas) == 0:
+        print("Nenhuma consulta cadastrada.")
+
+    else:
+        for consulta in consultas:
+            print("------------------------------")
+            print(f"ID: {consulta['id']}")
+            print(f"Paciente: {consulta['paciente']}")
+            print(f"Telefone: {consulta['telefone']}")
+            print(f"Médico: {consulta['medico']}")
+            print(f"Especialidade: {consulta['especialidade']}")
+            print(f"Data: {consulta['data']}")
+            print(f"Horário: {consulta['horario']}")
+            print(f"Status: {consulta['status']}")
+
+        print("------------------------------")
+
+
+# Menu principal
+while True:
+    print("\n===== AGENDA CLÍNICA =====")
+    print("1 - Cadastrar consulta")
+    print("2 - Listar consultas")
+    print("0 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == "1":
+        cadastrar_consulta()
+
+    elif opcao == "2":
+        listar_consultas()
+
+    elif opcao == "0":
+        print("Encerrando o sistema...")
+        break
+
+    else:
+        print("Opção inválida!")
