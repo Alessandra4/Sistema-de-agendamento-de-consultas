@@ -1,0 +1,10 @@
+import json
+
+# Carregando as consultas salvas
+with open("banco_dados.json", "r", encoding="utf-8") as arquivo:
+    consultas = json.load(arquivo)
+
+# Função para salvar as consultas
+def salvar_consultas():
+    with open("banco_dados.json", "w", encoding="utf-8") as arquivo:
+        json.dump(consultas, arquivo, indent=4, ensure_ascii=False)
