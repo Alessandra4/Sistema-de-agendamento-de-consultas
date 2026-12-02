@@ -51,7 +51,7 @@ Dessa forma, as consultas cadastradas permanecem salvas mesmo depois que o progr
 5. Execute o comando:
 
 ```bash
-python main.py
+main.py
 ```
 
 ## 8. Considerações finais
