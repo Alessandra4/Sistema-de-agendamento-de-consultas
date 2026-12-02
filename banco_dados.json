@@ -1,0 +1,12 @@
+[
+    {
+        "id": 2,
+        "paciente": "julio",
+        "telefone": "87995643223",
+        "medico": "mario",
+        "especialidade": "cardiologia",
+        "data": "22/12/2026",
+        "horario": "14:30",
+        "status": "Agendada"
+    }
+]
